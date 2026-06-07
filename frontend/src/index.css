@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-bebas: "Bebas Neue", sans-serif;
+  --font-anton: "Anton", sans-serif;
+  --font-poppins: "Poppins", sans-serif;
+  --font-inter: "Inter", sans-serif;
+  
+  --color-neon-orange: #FF4D00;
+  --color-neon-purple: #9D00FF;
+  --color-neon-cyan: #00F7FF;
+  
+  --color-bg-stage: #050505;
+  --color-bg-card: #101010;
+  
+  --animate-spotlight: spotlight 15s ease infinite;
+  --animate-float: float 6s ease-in-out infinite;
+}
+
+@keyframes spotlight {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  33% {
+    transform: translate(100px, -80px) scale(1.15);
+  }
+  66% {
+    transform: translate(-80px, 60px) scale(0.9);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+/* Neon utilities */
+.neon-glow-orange {
+  text-shadow: 0 0 10px rgba(255, 77, 0, 0.6), 0 0 20px rgba(255, 77, 0, 0.3);
+}
+
+.neon-glow-purple {
+  text-shadow: 0 0 10px rgba(157, 0, 255, 0.6), 0 0 20px rgba(157, 0, 255, 0.3);
+}
+
+.neon-glow-cyan {
+  text-shadow: 0 0 10px rgba(0, 247, 255, 0.6), 0 0 20px rgba(0, 247, 255, 0.3);
+}
+
+.neon-border-orange {
+  box-shadow: 0 0 12px rgba(255, 77, 0, 0.4), inset 0 0 4px rgba(255, 77, 0, 0.2);
+  border-color: #FF4D00;
+}
+
+.neon-border-purple {
+  box-shadow: 0 0 12px rgba(157, 0, 255, 0.4), inset 0 0 4px rgba(157, 0, 255, 0.2);
+  border-color: #9D00FF;
+}
+
+.neon-border-cyan {
+  box-shadow: 0 0 12px rgba(0, 247, 255, 0.4), inset 0 0 4px rgba(0, 247, 255, 0.2);
+  border-color: #00F7FF;
+}
+
+.neon-bg-glow-orange {
+  box-shadow: 0 0 40px rgba(255, 77, 0, 0.15);
+}
+
+.neon-bg-glow-purple {
+  box-shadow: 0 0 40px rgba(157, 0, 255, 0.15);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1a1a1a;
+  border-radius: 3px;
+  transition: background 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FF4D00;
+}
+
+body {
+  background-color: #050505;
+  color: #FFFFFF;
+  font-family: 'Poppins', 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom animations helper */
+.animation-delay-2000 {
+  animation-delay: 2s;
+}
+.animation-delay-4000 {
+  animation-delay: 4s;
+}
